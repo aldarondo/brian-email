@@ -2,7 +2,7 @@ services:
   brian-email:
     image: ghcr.io/aldarondo/brian-email:latest
     container_name: brian-email
-    restart: unless-stopped
+    restart: always
     environment:
       - GMAIL_USER=${GMAIL_USER}
       - GMAIL_APP_PASSWORD=${GMAIL_APP_PASSWORD}
